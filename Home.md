@@ -1,3 +1,3 @@
 Welcome to the funnyApp wiki!
 
-* [MVP List](#)
+* [MVP List](https://github.com/siascone/funnyApp/wiki/MVP-List)
